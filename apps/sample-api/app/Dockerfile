@@ -1,5 +1,5 @@
 # Base pública gratuita fixada; nenhum componente AWS é necessário.
-FROM cgr.dev/chainguard/wolfi-base@sha256:e9b8c3739e5fb5fc778843a2ce74f8620588c9ddc9c44918cead527abcb0b628 AS python-base
+FROM cgr.dev/chainguard/wolfi-base@sha256:b21adfae7b9dbb0d111b082ad484b38ec007d86b3bdc5b67b2bdeafbeebb82d1 AS python-base
 RUN apk upgrade --no-cache && apk add --no-cache 'python-3.12>=3.12.15-r2' ca-certificates
 
 FROM python-base AS builder
